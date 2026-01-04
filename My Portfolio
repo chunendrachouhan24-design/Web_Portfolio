@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chunendra Chouhan | Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: #f4f6f8;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #1e293b;
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 1.1rem;
+    }
+
+    nav {
+      background: #0f172a;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .box {
+      background: white;
+      padding: 25px;
+      margin-bottom: 30px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      color: #1e293b;
+    }
+
+    /* Photo Section */
+    .photo-section {
+      text-align: center;
+    }
+
+    .photo-section img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #1e293b;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      margin-bottom: 15px;
+    }
+
+    /* Skills */
+    .skills ul {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 10px;
+    }
+
+    .skills li {
+      background: #e2e8f0;
+      padding: 10px;
+      text-align: center;
+      border-radius: 5px;
+    }
+
+    /* Contact links */
+    #contact a {
+      color: #1e293b;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    #contact a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      background: #1e293b;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Chunendra Chouhan</h1>
+    <p>Student | Web Developer | Programmer</p>
+  </header>
+
+  <nav>
+    <a href="#photo">Photo</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section>
+
+    <!-- Photo Section -->
+    <div class="box photo-section" id="photo">
+      <!-- Put photo.jpg in same folder -->
+      <img src="photo.jpg" alt="Profile Photo">
+      <h2>Chunendra Chouhan</h2>
+      <p>Web Developer | Programmer</p>
+    </div>
+
+    <!-- About -->
+    <div class="box" id="about">
+      <h2>About Me</h2>
+      <p>
+        Hello! I am Chunendra Chouhan, a passionate student and beginner web developer.
+        I enjoy building simple and responsive websites using HTML, CSS,
+        JavaScript, and C programming. I am always eager to learn new skills.
+      </p>
+    </div>
+
+    <!-- Skills -->
+    <div class="box skills" id="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>C Programming</li>
+        <li>Basic Java</li>
+        <li>Problem Solving</li>
+      </ul>
+    </div>
+
+    <!-- Projects -->
+    <div class="box" id="projects">
+      <h2>Projects</h2>
+      <p><strong>Student Registration Form</strong> – HTML & CSS</p>
+      <p><strong>JavaScript Calculator</strong> – Basic arithmetic operations</p>
+      <p><strong>C Programs</strong> – Arrays, loops, patterns</p>
+    </div>
+
+    <!-- Contact -->
+    <div class="box" id="contact">
+      <h2>Contact</h2>
+      <p>Email: chunendrachouhan@gmail.com</p>
+      <p>Phone: +91 62673 XXXXX</p>
+
+      <p>
+        GitHub:
+        <a href="https://github.com/chunendrachouhan24-design" target="_blank">
+          https://github.com/chunendrachouhan24-design
+        </a>
+      </p>
+
+      <p>
+        LinkedIn:
+        <a href="https://www.linkedin.com/in/chunendra-chouhan-761a57386" target="_blank">
+          https://www.linkedin.com/in/chunendra-chouhan-761a57386
+        </a>
+      </p>
+    </div>
+
+  </section>
+
+  <footer>
+    <p> © 2026 Chunendra Chouhan | Portfolio</p>
+  </footer>
+
+</body>
+</html>
